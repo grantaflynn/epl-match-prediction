@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Personal scratch notebook (not part of the published project)
+starter_notebook.ipynb
+
+# OS / editor files
+.DS_Store
+.vscode/

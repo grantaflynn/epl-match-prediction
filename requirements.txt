@@ -1,0 +1,12 @@
+# Data handling
+pandas>=2.3.3
+numpy>=2.3.4
+
+# Modeling: decision tree, random forest, gradient boosting, metrics
+scikit-learn>=1.7.2
+
+# Charts
+matplotlib>=3.10.7
+
+# Jupyter kernel for running the notebook
+ipykernel>=7.0
